@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  HF_NAMESPACE: nysmarkets
+  HF_NAMESPACE: nys-markets
   FIRM_SLUG: nys-markets
   DEALSTORE_ID: 2910
   FIRM_NAME: NYS Markets
