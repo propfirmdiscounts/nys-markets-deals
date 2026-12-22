@@ -1,0 +1,8 @@
+# NYS Markets Discount Code & Deals History
+
+This dataset tracks historical deal observations for NYS Markets from PropFirmDiscount.com.
+
+Standing exclusive discount code: PFD (75%)
+Works any time on all NYS Markets challenges and accounts.
+
+Prop firm page: https://propfirmdiscount.com/prop-firm/nys-markets/
