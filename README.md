@@ -10,7 +10,7 @@ As of December 2026, the verified NYS Markets discount code is PFD — 75% OFF, 
 - Discount: 75% off (what the code takes off the firm's newest deal; it applies to every NYS Markets deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-12
-- Trustpilot: [3.7/5 (3675 reviews)](https://www.trustpilot.com/review/nysmarkets.com)
+- Trustpilot: [3.6/5 (3758 reviews)](https://www.trustpilot.com/review/nysmarkets.com)
 - GitHub repository: [NYS Markets Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/nys-markets-deals)
 - Activate: [Activate NYS Markets Discount Code](https://propfirmdiscount.com/go/nys-markets)
 - Firm page: [NYS Markets Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/nys-markets/)
