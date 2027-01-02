@@ -2,10 +2,6 @@
 
 As of January 2027, the verified NYS Markets discount code is PFD — 75% OFF, which can be applied on the checkout page anytime. The newest is "Discount Increased (code PFD)".
 
-> NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profile keeps that breadth readable with company information, contact details, trader reviews and regular fees by market, account type and size. One Rule, Turbo, Flex, Instant and Instant Daily routes sit alongside The Bee and Thunder accounts, each with profit target, drawdown, consistency and payout rules to check against your trading style. Current deals and discount codes are listed on the separate NYS Markets deals page.
->
-> — NYS Markets, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/nysmarkets.com)
-
 - Code: PFD
 - Discount: 75% off (what the code takes off the firm's newest deal; it applies to every NYS Markets deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
